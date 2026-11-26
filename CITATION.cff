@@ -6,7 +6,7 @@ authors:
   - family-names: "Juzek"
     given-names: "Thomas Stephan"
     orcid: "https://orcid.org/0000-0002-3204-3879"
-repository-code: "https://github.com/tjuzek/ai-34-languages"
+repository-code: "https://github.com/fsu-langcomp/ai-34-languages"
 preferred-citation:
   type: article
   title: "AI-Associated Lexical Shifts Across 34 Languages: Cross-Lingual Convergence and Diachronic Uptake in News Writing"
